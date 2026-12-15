@@ -1,0 +1,5 @@
+Ultimo controllo delle recensioni senza novità.
+Commit di servizio: GitHub spegne le azioni programmate dopo
+60 giorni di inattività del repo.
+
+2026-12-15 01:30 UTC
